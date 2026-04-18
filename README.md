@@ -8,3 +8,8 @@ Pushing to Github
 currently experimenting with branching
 second trial, i miss the first
 third trial
+learning branching
+DevOps tools to learn
+Docker
+Kubernetes
+Terrafoam
